@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-bg: #020617;
+  --color-cyber-card: #0b1329;
+  --color-cyber-border: #1e293b;
+  --color-cyber-neonBlue: #00f0ff;
+  --color-cyber-neonGreen: #39ff14;
+  --color-cyber-neonRed: #ff007f;
+  
+  --shadow-neon: 0 0 15px rgba(0, 240, 255, 0.3);
+}
+
+/* Kustomisasi global dasar */
+body {
+  margin: 0;
+  background-color: var(--color-cyber-bg);
+  color: #ffffff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  overflow-x: hidden;
+}
