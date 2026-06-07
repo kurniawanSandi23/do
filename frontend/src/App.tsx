@@ -6,13 +6,13 @@ import { Dashboard } from './pages/Dashboard';
 
 // Komponen Proteksi Route (Mencegah Admin masuk dashboard jika belum login)
 const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
-  const token = localStorage.getItem('token');
-  
+  const token = localStorage.getItem('access_token') || localStorage.getItem('token');
+
   if (!token) {
     // Jika tidak ada token terdeteksi di browser, tendang kembali ke login
     return <Navigate to="/login" replace />;
   }
-  
+
   return <>{children}</>;
 };
 
